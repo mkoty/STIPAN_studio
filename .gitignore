@@ -4,3 +4,7 @@ dist
 *.local
 .vite
 .idea
+*.tsbuildinfo
+vite.config.d.ts
+vite.config.js
+*.pdf
