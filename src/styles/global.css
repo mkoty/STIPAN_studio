@@ -26,3 +26,8 @@ body {
     scroll-behavior: auto !important;
   }
 }
+
+@media (pointer: fine) and (min-width: 1024px) {
+  body:not(.no-custom-cursor) { cursor: none; }
+  body:not(.no-custom-cursor) a, body:not(.no-custom-cursor) button { cursor: none; }
+}
