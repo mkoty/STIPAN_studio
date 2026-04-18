@@ -1,0 +1,15 @@
+.footer {
+  border-top: 1px solid var(--border);
+  padding-block: 32px;
+  font-size: var(--fs-small);
+  color: var(--fg-dim);
+}
+.row {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.muted { color: var(--fg-mute); font-size: 0.75rem; }
+@media (min-width: 768px) {
+  .row { flex-direction: row; align-items: center; justify-content: space-between; }
+}
