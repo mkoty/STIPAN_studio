@@ -23,4 +23,6 @@
   --dur-fast: 200ms;
   --dur-base: 450ms;
   --dur-slow: 800ms;
+
+  color-scheme: dark;
 }
