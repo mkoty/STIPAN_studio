@@ -1,0 +1,61 @@
+.section { background: var(--bg); }
+
+.head { display: grid; gap: 32px; margin-bottom: clamp(64px, 8vw, 120px); }
+.portrait {
+  border-radius: 16px;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  background: var(--bg-elev);
+}
+.intro { display: grid; gap: 24px; align-content: center; }
+.title { font-size: var(--fs-section); }
+.lead { color: var(--fg-dim); font-size: clamp(1rem, 1.4vw, 1.25rem); max-width: 56ch; }
+
+.principles {
+  display: grid;
+  gap: 32px;
+  margin-bottom: clamp(64px, 8vw, 120px);
+}
+.principles li { display: grid; gap: 12px; padding-block: 24px; border-top: 1px solid var(--border); }
+.pNum { font-family: var(--font-display); font-weight: 800; color: var(--accent); }
+.pTitle { font-family: var(--font-display); font-weight: 800; font-size: clamp(1.5rem, 3vw, 2.5rem); }
+.pBody { color: var(--fg-dim); max-width: 56ch; }
+
+.timeline { margin-bottom: clamp(64px, 8vw, 120px); }
+.tlTitle { color: var(--fg-dim); margin-bottom: 24px; }
+.tlList {
+  display: grid;
+  gap: 12px;
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+}
+.tlItem {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 16px;
+  padding-block: 8px;
+  border-bottom: 1px solid var(--border);
+}
+.tlYear { font-family: var(--font-display); font-weight: 800; color: var(--accent); }
+.tlCompany { color: var(--fg); }
+
+.hobbies {}
+.hobbyList { display: grid; gap: 16px; grid-template-columns: 1fr; }
+.hobby { display: grid; gap: 8px; }
+.hobbyMedia {
+  aspect-ratio: 4 / 5;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--bg-elev);
+}
+.hobbyLabel { font-size: var(--fs-small); color: var(--fg-dim); text-transform: uppercase; letter-spacing: 0.16em; }
+
+@media (min-width: 768px) {
+  .head { grid-template-columns: 1fr 1fr; gap: 48px; }
+  .principles { grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .principles li { border-top: 1px solid var(--border); }
+  .tlList { grid-template-columns: repeat(7, 1fr); gap: 0; }
+  .tlItem { grid-template-columns: 1fr; border-bottom: 0; border-right: 1px solid var(--border); padding: 12px; }
+  .tlItem:last-child { border-right: 0; }
+  .hobbyList { grid-template-columns: repeat(3, 1fr); gap: 24px; }
+}
