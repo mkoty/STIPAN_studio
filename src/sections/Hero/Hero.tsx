@@ -4,7 +4,7 @@ import { Picture } from '@/components/Picture/Picture';
 import { MagneticButton } from '@/components/MagneticButton/MagneticButton';
 import { RevealText } from '@/components/RevealText/RevealText';
 import { toAsset } from '@/assets/loadPicture';
-import bgRaw from '@/assets/films/logo.jpg?w=960;1440;1920&format=avif;webp;jpg&as=picture';
+import bgRaw from '@/assets/films/logo.jpg?w=960;1440&format=avif;webp;jpg&as=picture';
 import styles from './Hero.module.css';
 
 const bg = toAsset(bgRaw);

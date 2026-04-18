@@ -21,3 +21,18 @@ declare module '*?*as=metadata*' {
   const src: { src: string; width: number; height: number; format: string };
   export default src;
 }
+
+declare module '*&as=url' {
+  const src: string;
+  export default src;
+}
+
+declare module '*?as=url' {
+  const src: string;
+  export default src;
+}
+
+declare module '*?*&as=url' {
+  const src: string;
+  export default src;
+}
