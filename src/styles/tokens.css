@@ -1,0 +1,26 @@
+:root {
+  --bg: #0E0E0E;
+  --bg-elev: #1A1A1A;
+  --fg: #F4F1EC;
+  --fg-dim: rgba(244, 241, 236, 0.6);
+  --fg-mute: rgba(244, 241, 236, 0.4);
+  --accent: #D4FF3A;
+  --border: rgba(244, 241, 236, 0.12);
+
+  --font-display: 'Unbounded', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+
+  --container-max: 1440px;
+  --container-pad: clamp(16px, 4vw, 48px);
+  --section-pad-y: clamp(80px, 12vw, 160px);
+
+  --fs-hero: clamp(3rem, 12vw, 10rem);
+  --fs-section: clamp(2rem, 6vw, 5rem);
+  --fs-body: clamp(1rem, 1.1vw, 1.125rem);
+  --fs-small: 0.875rem;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 200ms;
+  --dur-base: 450ms;
+  --dur-slow: 800ms;
+}

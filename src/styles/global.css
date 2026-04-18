@@ -1,0 +1,28 @@
+html { scroll-behavior: auto; /* Lenis handles smooth */ }
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: 1.5;
+}
+::selection { background: var(--accent); color: var(--bg); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 2px; }
+
+.container {
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--container-pad);
+}
+.section { padding-block: var(--section-pad-y); }
+
+.h-display { font-family: var(--font-display); font-weight: 800; line-height: 0.95; letter-spacing: -0.02em; }
+.t-mono { font-family: var(--font-body); text-transform: uppercase; letter-spacing: 0.12em; font-size: var(--fs-small); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
