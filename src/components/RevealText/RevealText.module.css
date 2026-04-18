@@ -1,0 +1,6 @@
+.mask {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+}
+.line { display: inline-block; will-change: transform; }
